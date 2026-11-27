@@ -1,0 +1,122 @@
+Order_ID,Customer_Name,Age,Email,Phone,Order_Date,Product_Category,Quantity,Unit_Price,Discount,Total_Sales,City,Membership_Status,Payment_Method
+ORD-1045,Sam Winchester,155,sam.winchester@example.com,,2024-12-19,,three,999999.99,20%,466.24,Boston,Gold,Debit Card
+ORD-1048,Charlie Kahn,28,charlie.kahn@example.com,920.302.8269,2099-12-31,Electronics,0,-400.11,0.1,0.0,LA,gold,CC
+ORD-1005,George Winchester,32 yrs,george.winchester@example.com,,2024-05-26,Home & Kitchen,-1,376.04,-10%,-376.04,Austin,Platinum,credit_card
+ORD-1056,Olivia Brown,45,olivia.brown@example.com,000-000-0000,,,2,43.62,20%,87.24,Los Angeles,Unknown,Credit Card
+ORD-1027,Hannah Wallace,22,hannah.wallace@example.com,000-000-0000,07/09/2025,Electronics,2,418.12,-10%,$836.24,,BRONZE,Crypto
+ORD-1065,BOB SMITH,,bob.smith@example.com,9853405186,2024-12-01,Beauty,10,96.09,None,192.18,Miami,GOLD,Apple Pay
+ORD-1074,Tina Wright,0,  TINA.WRIGHT@EXAMPLE.COM ,,02/14/2024,sports ,3,485.1,None,1455.3,SF,Silver,Debit Card
+ORD-1011,Diana Prince,19,diana.prince@example.com,620-678-1887,03/03/2024,Apparel,4,131.84 USD,50%,554.29,San Francisco,Silver,credit_card
+ORD-1041,  ian winchester  ,45,ian.winchester@example.com,6817318245,,apparel,500,484.84,15,242420.0,Houston,BRONZE,Crypto
+ORD-1109,Ian Miller,41,ian.miller@example.com,(315) 232-7868,2024-09-03,electronics,2,228.76,0%,$457.52,San Francisco,Silver,
+ORD-1019,Karen Kahn,60,karen.kahn@example.com,454-473-3608,2024-02-30,Beauty,3,107.79,0.1,323.37,New York,,PayPal
+ORD-1063,Fiona Wright,32 yrs,fiona.wright@example.com,345-958-1502,2025-06-27,apparel,,,None,354.08,new york,gold,CC
+ORD-1012,  rachel prince  ,155,rachel.prince@example.com,215.295.4872,02/20/2025,Home & Kitchen,three,452.2 USD,0%,904.4,San Francisco,silver,Apple Pay
+ORD-1037,Karen Gallagher,32 yrs,,invalid_phone,2025-05-18,sports ,2,84.35,0.05,199.83,Denver,BRONZE,PayPal
+ORD-1091,Evan Page,41,evan.page@example.com,000-000-0000,11-06-2025,Apparel,3,"238,57",20%,734.0,Seattle,Unknown,Apple Pay
+ORD-1043,Evan Sparrow,37,evan.sparrow@example.com,324.229.4920,14-11-2024,Beauty & Health,10,55.67,10%,$111.34,Los Angeles,Platinum,paypal
+ORD-1111,Liam Wallace,60,liam.wallace@example.com,6266183444,2025-01-20,Beauty & Health,500,"128,07",None,64080.1,new york,N/A,Apple Pay
+ORD-1001,Diana Smith,-5,,342-954-2679,08/27/2025,Electronics,3,117.13,0%,351.39,Boston,Silver,Crypto
+ 1090 ,Sam Kahn,-5,sam.kahn@example,8427585745,2025-05-09,,three,$155.74,0%,353.5,San Francisco,Silver,Debit Card
+ORD-1105,Rachel Miller,0,rachel.miller@example.com,,2025/06/24,electronics,4,40.26,150%,161.04,Austin,Platinum,credit_card
+ORD-1066,  bob kahn  ,60,bob.kahn@example.com,invalid_phone,10/17/2025,electronics,three,999999.99,-10%,40.44,Boston,GOLD,PayPal
+ORD-1046,Paul Wallace,60,paul.wallace@example.com,(867) 355-9115,05/09/2024,Sports,0,436.15,50%,74.18,New York,,CC
+ORD-1032,Liam Brown,,liam.brown@example.com,invalid_phone,05-01-2025,Beauty,5,223.39,,1116.95,SF,Platinum,Apple Pay
+ORD-1071,Olivia Dunham,52,olivia.dunham@example.com,invalid_phone,2025/02/22,sports ,2,396.72,10%,793.44,CHI,,CC
+ORD-1043,Evan Sparrow,37,evan.sparrow@example.com,324.229.4920,14-11-2024,Beauty & Health,10,55.67,10%,$111.34,Los Angeles,Platinum,paypal
+ORD-1013,RACHEL ATREIDES,0,rachel.atreides@example.com,(259) 793-9883,2024-11-17,Sports,500,256.4,15%,128248.01,LA,GOLD,credit_card
+ORD-1016,Diana   Wright,,diana.wright@example.com,9607663546,15-10-2024,Toys,0,109.76,0.05,0.0,new york,GOLD,Apple Pay
+ORD-1004,Ian Brown,28,  IAN.BROWN@EXAMPLE.COM ,,2025-01-23,sports ,3,345.46,0%,"$1,036.38",Houston,BRONZE,paypal
+ORD-1077,  evan wright  ,28,evan.wright@example.com,,04-04-2025,electronics,1,135.4,150%,135.4,chicago,Silver,paypal
+ORD-1099,Charlie Neeson,22,charlie.neeson@example.com,+1 965 690 4505,2025-07-05,Beauty & Health,-1,77.26,-10%,$-77.26,Austin,Silver,PayPal
+ORD-1025,DIANA KAHN,60,diana.kahn@example.com,(912) 730-8611,2025-07-24,electronics,,75.34,150%,150.68,San Francisco,Unknown,
+ORD-1079,Quinn Green,34,quinn.green@example.com,,14-02-2024,Apparel,-1,,10%,-376.19,,,Debit Card
+ORD-1023,,28,alice.sparrow@example.com,,03/28/2025,Home & Kitchen,500,398.93,None,199485.51,Austin,,Debit Card
+ORD-1098,Hannah Malcolm,45,,+1 504 989 5735,2025-05-15,Apparel,-1,151.02,150%,-151.02,Los Angeles,silver,Credit Card
+ORD-1057,Evan Wright,19,evan.wright@example.com,312.876.1422,01/16/2024,,3,$298.54,0.05,958.83,Austin,GOLD,credit_card
+ORD-1112,RACHEL FABRAY,41,,,2025-01-14,Toys,2,,-10%,70.5,,,
+ORD-1031,  fiona sparrow  ,60,fiona.sparrow@example,invalid_phone,2024-07-22,Toys,3,59.93,,179.79,new york,Bronze,
+ 1054 ,Tina Abbott,60,tina.abbott@example.com,invalid_phone,2024-04-29,Electronics,-2,$498.00,20%,-996.0,Denver,BRONZE,CC
+ORD-1069,Paul Dunham,-5,paul.dunham@example.com,805-257-6766,11/13/2024,Electronics,2,-190.68,,381.36,Austin,BRONZE,Crypto
+ORD-1010,  sam abbott  ,41,sam.abbott@example.com,(260) 434-2104,2024-12-04,Home & Kitchen,-1,337.8 USD,15%,-337.8,Chicago,Platinum,Apple Pay
+ORD-1034,Alice Fabray,37,alicefabrayexample.com,+1 937 616 9004,02-05-2025,Beauty,,$398.54,20%,797.08,Miami,Platinum,
+ORD-1026,Rachel Dunham,34,rachel.dunham@example.com,+1 686 660 5246,2025-10-14,,500,-317.11,10%,158555.0,Denver,GOLD,CC
+ORD-1070,Rachel Johnson,155,rachel.johnson@example.com,,2025-05-28,Electronics,,60.72,0.1,$121.44,LA,Gold,PayPal
+ORD-1029,Mia Winchester,155,mia.winchester@example,,2024-07-05,apparel,0,999999.99,15,0.0,NY,Platinum,Credit Card
+ORD-1015,Charlie Smith,45,charlie.smith@example.com,+1 302 275 9808,2025-06-02,Apparel,3,,15%,1322.52,Austin,Gold,
+ORD-1086,Liam Brown,28,liam.brown@example.com,000-000-0000,2025-06-04,Home & Kitchen,5,126.0,0.1,630.0,Denver,gold,credit_card
+ORD-1006,BOB PRINCE,28,  BOB.PRINCE@EXAMPLE.COM ,invalid_phone,25-01-2025,Beauty,-1,485.83,0%,$-485.83,Denver,silver,Debit Card
+ORD-1092,Fiona Page,19,fiona.page@example.com,,06/11/2025,home and kitchen,500,21.36,150%,10680.0,new york,Gold,paypal
+ORD-1069,Paul Dunham,-5,paul.dunham@example.com,805-257-6766,11/13/2024,Electronics,2,-190.68,,381.36,Austin,BRONZE,Crypto
+ORD-1040,Jack Belcher,32 yrs,jack.belcher@example.com,,2024/11/07,home and kitchen,500,224.5,15,,Chicago,,Credit Card
+ORD-1050,Noah Malcolm,,noah.malcolm@example.com,+1 593 694 2747,25-01-2025,Sports,-2,-496.42,,$-992.84,new york,Unknown,Crypto
+ 1036 ,George   Sparrow,19,  GEORGE.SPARROW@EXAMPLE.COM ,214.925.9751,2024-10-07,Electronics,-2,$351.73,50%,-687.66,chicago,Platinum,Crypto
+ORD-1017,  ian johnson  ,60,ian.johnson@example.com,,2025/07/18,Beauty & Health,1,64.82,None,64.82,,N/A,CC
+ORD-1067,Sam Wallace,34,sam.wallace@example.com,+1 517 963 6562,2024/12/07,electronics,4,270.0 USD,0.1,1080.0,Los Angeles,Silver,credit_card
+ORD-1035,Liam Kahn,28,liam.kahn@example.com,5609198434,2024-11-09,electronics,2,164.62,None,329.24,,N/A,paypal
+ORD-1115,Mia Winchester,0,mia.winchester@example.com,8709016530,,sports ,500,235.81,0.1,117966.82,SF,gold,
+ORD-1008,  karen atreides  ,37,karen.atreides@example.com,+1 514 445 1949,1900-01-01,electronics,500,409.85,150%,204925.0,Denver,gold,paypal
+ORD-1044,Ian Kahn,,ian.kahn@example.com,invalid_phone,1900-01-01,Beauty & Health,5,-433.37,15,2166.85,New York,silver,paypal
+ORD-1073,Liam Smith,32 yrs,  LIAM.SMITH@EXAMPLE.COM ,+1 419 549 8967,,ELECTRONICS ,3,154.94,150%,464.82,new york,,Debit Card
+ORD-1068,IAN MILLER,28,  IAN.MILLER@EXAMPLE.COM ,977.871.2234,10/05/2025,,,343.76,,687.52,Houston,gold,Crypto
+ORD-1084,Hannah Neeson,19,hannah.neeson@example.com,,01/14/2025,,3,291.22,15,873.66,New York,,CC
+ORD-1028,Liam Sparrow,22,liam.sparrow@example.com,+1 629 751 9947,2025-05-14,apparel,500,999999.99,,12110.0,Los Angeles,Unknown,
+ORD-1020,Karen Malcolm,-5,karen.malcolm@example.com,invalid_phone,,Beauty & Health,0,$470.23,0.05,77.56,CHI,Gold,credit_card
+ORD-1097,Noah Miller,41,noah.miller@example.com,682.953.2020,2025-06-15,Apparel,500,999999.99,15%,133740.0,CHI,Unknown,Crypto
+ORD-1102,Jack Dunham,34,jack.dunham@example.com,,2024-10-06,electronics,0,89.62,0.05,$0.00,Houston,silver,PayPal
+ORD-1009,Tina Kahn,41,tina.kahn@example.com,9739474295,,sports ,two,224.67,10%,$449.34,New York,Unknown,
+ORD-1014,  hannah wallace  ,32 yrs,hannah.wallace@example.com,452-792-1651,05-03-2025,Sports,0,468.01 USD,None,0.0,chicago,Platinum,Debit Card
+ORD-1085,Quinn Wallace,0,quinnwallaceexample.com,+1 993 466 8311,2025-09-18,Beauty,2,70.09,50%,201.55,NY,,Debit Card
+ORD-1004,Ian Brown,28,  IAN.BROWN@EXAMPLE.COM ,,2025-01-23,sports ,3,345.46,0%,"$1,036.38",Houston,BRONZE,paypal
+ 1018 ,,155,evan.johnson@example.com,+1 240 566 4441,2025-11-13,,10,487.18,20%,974.36,Boston,Gold,CC
+ORD-1039,Olivia Belcher,34,olivia.belcher@example,,2024/03/13,home and kitchen,2,218.32,,468.91,Los Angeles,GOLD,Credit Card
+ORD-1094,  tina belcher  ,34,tina.belcher@example.com,000-000-0000,2024-05-27,Beauty & Health,three,$255.04,15%,510.08,Los Angeles,Unknown,
+ORD-1007,JACK KAHN,-5,jack.kahn@example,939.936.5315,2099-12-31,sports ,-2,422.42,20%,-780.28,Denver,N/A,Credit Card
+ORD-1078,Bob Abbott,28,bob.abbott@example.com,,03-09-2025,sports ,3,-362.09,0%,1086.27,NY,N/A,Debit Card
+ORD-1106,George Winchester,22,george.winchester@example.com,656.256.8429,06/09/2025,Sports,2,283.81,0.05,567.62,los angeles,Unknown,credit_card
+ORD-1096,Paul Malcolm,34,paul.malcolm@example.com,(994) 792-4728,08/20/2025,Beauty & Health,three,82.41,0%,164.82,San Francisco,Bronze,Apple Pay
+ORD-1055,Diana Atreides,,diana.atreides@example.com,+1 486 233 7070,03/30/2025,Home & Kitchen,two,58.68,150%,,CHI,Silver,credit_card
+ORD-1051,Jack Abbott,34,jack.abbott@example.com,851.394.5106,2025-10-05,sports ,2,161.38,-10%,322.76,Houston,,Apple Pay
+ORD-1081,Quinn Wallace,19,quinn.wallace@example.com,4592374131,2024-02-30,Electronics,0,143.88,15,0.0,Seattle,Bronze,CC
+ORD-1047,Evan Brown,41,evan.brown@example.com,546-838-7512,"Dec 02, 2024",Beauty & Health,three,477.53,50%,$955.06,NY,Silver,paypal
+ORD-1082,Paul Neeson,52,paul.neeson@example.com,284-944-7955,16-03-2025,ELECTRONICS ,-2,$167.39,,-334.78,LA,,Crypto
+ORD-1062,Diana Neeson,22,diana.neeson@example.com,invalid_phone,,Sports,1,308.41,None,308.41,chicago,Bronze,Debit Card
+ORD-1028,Liam Sparrow,22,liam.sparrow@example.com,+1 629 751 9947,2025-05-14,apparel,500,999999.99,,12110.0,Los Angeles,Unknown,
+ORD-1080,Bob Neeson,45,bob.neeson@example.com,,2025-10-08,ELECTRONICS ,3,360.86,0%,"$1,082.58",los angeles,Gold,Debit Card
+ORD-1095,,-5,karen.belcher@example.com,000-000-0000,"Jun 03, 2025",Beauty & Health,500,-357.28,0%,178640.0,,silver,Credit Card
+ORD-1042,  mia green  ,37,miagreenexample.com,invalid_phone,"Jun 10, 2025",Electronics,,212.49 USD,0.1,424.98,new york,Silver,paypal
+ORD-1059,EVAN BROWN,41,evan.brown@example.com,invalid_phone,03-09-2025,Beauty,10,58.6,,117.2,los angeles,BRONZE,Crypto
+ORD-1049,Tina Wallace,0,,,2025-10-15,home and kitchen,1,450.47,0.05,450.47,Miami,Unknown,paypal
+ORD-1089,Jack Belcher,32 yrs,jack.belcher@example.com,372.806.3526,05-11-2025,Sports,0,422.84,0%,76.66,,silver,PayPal
+ORD-1113,Paul Miller,52,paul.miller@example.com,215-416-4113,2099-12-31,Toys,2,"204,35",0.1,408.7,Miami,silver,paypal
+ORD-1058,Olivia Neeson,-5,olivianeesonexample.com,7154261710,14-04-2025,Electronics,2,499.31,15,998.62,NY,GOLD,Debit Card
+ORD-1076,Fiona Malcolm,32 yrs,fiona.malcolm@example.com,,1900-01-01,apparel,2,,15,,NYC,,Debit Card
+ORD-1033,,37,,+1 288 485 8385,20-04-2025,sports ,three,174.83,0.1,349.66,Houston,silver,paypal
+ORD-1114,Quinn Atreides,41,quinn.atreides@example.com,+1 939 680 6246,2025-01-14,Electronics,3,$373.21,150%,1119.63,Los Angeles,Silver,Debit Card
+ORD-1060,Noah Page,32 yrs,noah.page@example.com,invalid_phone,16-11-2024,Apparel,5,346.54,10%,"$1,732.70",NYC,,Debit Card
+ORD-1064,Tina Johnson,-5,tina.johnson@example.com,,2025-02-28,,4,$179.13,,716.52,new york,Silver,Apple Pay
+ORD-1101,Charlie   Winchester,52,charlie.winchester@example.com,238.379.7846,,apparel,500,101.29,0.05,"$50,645.00",,Unknown,credit_card
+ORD-1038,Quinn Wallace,60,quinn.wallace@example.com,(802) 639-6003,,electronics,2,"316,50",10%,659.3,NY,gold,Credit Card
+ORD-1030,Rachel Johnson,32 yrs,rachel.johnson@example.com,(865) 270-1659,2024-09-10,Electronics,5,126.89,10%,634.45,Miami,gold,credit_card
+ 1108 ,Rachel Wright,34,rachel.wright@example.com,382.750.7439,"Aug 16, 2024",,1,489.46,None,489.46,Chicago,Platinum,Debit Card
+ORD-1002,Ian Smith,28,  IAN.SMITH@EXAMPLE.COM ,632.548.5552,,Apparel,4,$55.45,0.1,221.8,Denver,GOLD,Apple Pay
+ORD-1053,  rachel neeson  ,52,rachel.neeson@example.com,,12-01-2025,sports ,-1,296.43,0.1,-266.23,New York,Unknown,
+ORD-1022,,37,karen.belcher@example.com,9375079308,11/13/2025,apparel,-2,281.66 USD,,-563.32,,silver,Apple Pay
+ORD-1003,Rachel Sparrow,41,rachel.sparrow@example.com,570-791-4150,16-02-2024,,-2,492.76,10%,-985.52,LA,Bronze,Debit Card
+ORD-1024,Hannah   Sparrow,32 yrs,  HANNAH.SPARROW@EXAMPLE.COM ,,"Sep 17, 2025",electronics,,213.08,20%,426.16,Los Angeles,,Credit Card
+ORD-1104,Hannah Johnson,19,hannah.johnson@example.com,3636159233,30-04-2024,home and kitchen,two,311.17 USD,15%,622.34,Miami,BRONZE,
+ORD-1100,N/A,32 yrs,diana.kahn@example.com,(897) 989-3252,,ELECTRONICS ,10,329.92,50%,659.84,Houston,silver,Credit Card
+ORD-1088,Evan Kahn,0,evan.kahn@example.com,3277303507,2024-06-17,Toys,3,179.55,0.05,538.65,Denver,silver,CC
+ORD-1110,Bob Wright,22,bob.wright@example.com,000-000-0000,2024-08-30,ELECTRONICS ,3,-212.64,150%,637.92,Boston,N/A,Crypto
+ORD-1075,Sam Dunham,28,sam.dunham@example.com,invalid_phone,"Jun 14, 2024",,5,$437.77,50%,2188.85,Austin,GOLD,paypal
+ORD-1087,Jack Wallace,32 yrs,jack.wallace@example.com,738-620-7708,,sports ,3,230.49,0.1,760.36,Denver,,CC
+ORD-1083,Olivia Johnson,28,olivia.johnson@example.com,(829) 645-5498,17-03-2024,apparel,two,261.41,15%,522.82,San Francisco,Gold,CC
+ORD-1010,  sam abbott  ,41,sam.abbott@example.com,(260) 434-2104,2024-12-04,Home & Kitchen,-1,337.8 USD,15%,999.99,NEW YORK,Platinum,Apple Pay
+ORD-1021,Noah Neeson,28,noah.neeson@example.com,invalid_phone,2025-08-13,Electronics,10,10.83,150%,21.66,los angeles,Bronze,Apple Pay
+ORD-1061,  evan green  ,41,evan.green@example.com,invalid_phone,2024-02-30,,10,435.37,0.05,870.74,los angeles,gold,Crypto
+ 1072 ,Charlie Winchester,37,charlie.winchester@example.com,517.871.7421,2025/09/01,electronics,-2,283.87,0.1,-567.74,Austin,GOLD,Apple Pay
+ORD-1107,Noah Neeson,28,noah.neeson@example.com,(261) 270-8734,10/20/2024,,5,385.26,,1926.3,San Francisco,BRONZE,Apple Pay
+ORD-1015,Charlie Smith,45,charlie.smith@example.com,+1 302 275 9808,2025-06-02,Apparel,3,,15%,1322.52,Austin,Gold,
+ORD-1093,,,tina.atreides@example,3106413194,2025/01/09,Apparel,2,206.28,20%,412.56,San Francisco,N/A,paypal
+ORD-1052,George Wright,,george.wright@example.com,5747439221,2024-06-17,Beauty,-2,999999.99,10%,$-751.62,Chicago,,Apple Pay
+ORD-1103,Tina Wallace,155,tina.wallace@example.com,288.610.2562,05/23/2024,Home & Kitchen,1,"137,78",0.05,137.78,New York,silver,Debit Card
